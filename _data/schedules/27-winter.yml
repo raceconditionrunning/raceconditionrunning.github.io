@@ -1,0 +1,85 @@
+- date: "2027-01-09"
+  plan:
+    - time: "8:30"
+      route_id: cse-lake-union-loop
+    - time: "9:50"
+      route_id: cse-arboretum-azalea-way-ob
+
+- date: "2027-01-16"
+  plan:
+    - time: "8:30"
+      route_id: northgate-bitter-lake-ob
+    - time: "9:40"
+      route_id: northgate-carkeek-ob
+
+- date: "2027-01-23"
+  plan:
+    - time: "8:30"
+      route_id: cap-hill-i90-ob
+    - time: "10:20"
+      route_id: cap-hill-volunteer-park-westlake
+
+- date: "2027-01-30"
+  plan:
+    - time: "8:30"
+      route_id: locks-interbay-westlake-shipcanal-loop
+    - time: "10:10"
+      route_id: locks-discovery-loop
+
+- date: "2027-02-06"
+  plan:
+    - time: "8:30"
+      route_id: gas-works-lake-union-loop
+    - time: "9:30"
+      route_id: gas-works-around-green-lake-ob
+
+- date: "2027-02-13"
+  plan:
+    - time: "8:30"
+      route_id: cse-lwb-frog-pond-i90-trail-sodo
+    - time: "10:10"
+      route_id: sodo-duwamish-trail-1st-loop
+
+- date: "2027-02-20"
+  plan:
+    - time: "8:30"
+      route_id: westlake-elliot-bay-locks-burke-westlake-loop
+    - time: "10:30"
+      route_id: westlake-sculpture-park-kerry-park-loop
+
+- date: "2027-02-27"
+  plan:
+    - time: "8:30"
+      route_id: beacon-jefferson-park-chief-sealth-new-holly-ob
+    - time: "9:50"
+      route_id: beacon-cheasty-lwb-genessee-cc
+
+- date: "2027-03-06"
+  plan:
+    - time: "7:30"
+      route:
+        name: Lake Sammamish Half
+        map: https://www.orcarunning.com/race/lake-sammamish/
+        distance_mi: 13.1
+        notes: "May swap to 3/7 (Sunday)"
+
+- date: "2027-03-13"
+  plan:
+    - time: "8:30"
+      route_id: cse-arb-lwb-seward-loop-cc
+    - time: "10:50"
+      route_id: cc-chief-sealth-cc-center
+
+- date: "2027-03-20"
+  plan:
+    - time: "8:30"
+      route:
+        name: Drumheller Half Marathon SE
+        distance_mi: 13.1
+
+- date: "2027-03-27"
+  plan:
+    - time: "8:30"
+      route_id: cse-520-medina-loop-ob
+    - time: "10:40"
+      route_id: cse-magnuson-ob
