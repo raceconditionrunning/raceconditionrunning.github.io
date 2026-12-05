@@ -61,6 +61,7 @@
         name: Lake Sammamish Half
         map: https://www.orcarunning.com/race/lake-sammamish/
         distance_mi: 13.1
+        notes: "May swap to 3/7 (Sunday)"
 
 - date: "2027-03-13"
   plan:
@@ -72,10 +73,9 @@
 - date: "2027-03-20"
   plan:
     - time: "8:30"
-      route_id: roosevelt-carkeek-golden-gardens-roses-loop
-    - time: "11:00"
-      route_id: roosevelt-green-lake-loop
-      notes: "Boston folks: add a second lap of Green Lake for ~22 miles"
+      route:
+        name: Drumheller Half Marathon SE
+        distance_mi: 13.1
 
 - date: "2027-03-27"
   plan:
@@ -83,4 +83,3 @@
       route_id: cse-520-medina-loop-ob
     - time: "10:40"
       route_id: cse-magnuson-ob
-      notes: "Last 20+ miler before Boston (Apr 19)"
