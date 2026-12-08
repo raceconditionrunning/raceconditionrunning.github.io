@@ -79,7 +79,7 @@
 - date: "2026-12-12"
   plan:
     - time: "8:30"
-      route_id: ferry-terminal-cranes-alki
+      route_id: cse-arb-lwb-mt-baker
       notes: "Recovery from Seattle Marathon"
 
 - date: "2026-12-19"
