@@ -82,6 +82,16 @@
       route_id: cse-arb-lwb-mt-baker
       notes: "Recovery from Seattle Marathon"
 
+- date: "2026-12-16"
+  plan:
+    - time: "16:40"
+      route:
+        name: "Candy Cane Lane Run"
+        map: "https://onthegomap.com/?route=01a266ba-d0af-7348-91b9-cfe2dc286c6e&context=share"
+        distance_mi: 3
+      skip_brunch: true
+      notes: "Holiday run, festive attire encouraged!"
+
 - date: "2026-12-19"
   plan:
     - time: "8:30"
