@@ -98,7 +98,7 @@ def main():
                           })
 
             # add brunch after other phases
-            if i == len(phases) - 1 and dist and dist > 0:
+            if i == len(phases) - 1 and dist and dist > 0 and not phase.get('skip_brunch', False):
                 bstart = end
                 bend = bstart + timedelta(0, 90 * 60)
                 buid = str(bstart) + '@raceconditionrunning.com'

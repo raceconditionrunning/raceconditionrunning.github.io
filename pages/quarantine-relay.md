@@ -24,10 +24,10 @@ It would have been around this time of the year that one of RCR’s main events
 Passage Relay]({{ site.baseurl }}/img/ragnar-team-photo-2019.jpg) and had a blast! We were really
 looking forward to reliving this kind of experience, which essentially was a
 group camping/road trip. Unfortunately,
-[2020](https://twitter.com/NSLCpunk/status/1275822899279073280)
+[2020](https://en.wikipedia.org/wiki/COVID-19_pandemic)
 [had](https://i.redd.it/q7u3gx286m251.jpg)
 [other](https://twitter.com/Number10cat/status/1262854593446391813)
-[plans](https://twitter.com/JBomb11/status/1262421966582996992) and our regular
+[plans](https://www.cdc.gov/museum/timeline/covid19.html) and our regular
 group runs, as well as goal races, were put on hold indefinitely.
 
 As the novelty and peace of the WFH lull slowly faded, our group of
